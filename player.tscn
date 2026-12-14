@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://duft28gepd4yh" path="res://player.gd" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://b0b3m4vv7n4f1" path="res://arma.gd" id="2_onrkg"]
-[ext_resource type="PackedScene" path="res://Animation_Walking_withSkin.glb" id="3_modelo"]
+[ext_resource type="PackedScene" path="res://assets/personagens/Superhero_Male_FullBody.gltf" id="3_modelo"]
 [ext_resource type="AudioStream" path="res://gunshot.ogg" id="4_som"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fdm2o"]
