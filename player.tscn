@@ -34,11 +34,10 @@ script = ExtResource("2_onrkg")
 stream = ExtResource("4_som")
 
 [node name="RayCast3D" type="RayCast3D" parent="head/Camera3D" unique_id=403927185]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.2, -0.7)
 target_position = Vector3(0, 0, -50)
 
 [node name="tiro" type="MeshInstance3D" parent="head/Camera3D/RayCast3D" unique_id=223540677]
-transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 10000, 0, 0, -15)
+transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 50, 0.25, -0.2, -25.7)
 visible = false
 mesh = SubResource("BoxMesh_3c2fn")
 

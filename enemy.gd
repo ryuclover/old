@@ -6,7 +6,7 @@ signal morreu
 
 var velocidade = 2.0
 var gravidade = 12.0
-var vida = 3
+var vida = 1
 var player = null
 var mat_vermelho = StandardMaterial3D.new()
 
@@ -31,17 +31,22 @@ func _physics_process(delta):
 	move_and_slide()
 
 func levar_tiro():
+	if vida <= 0:
+		return
 	vida -= 1
 
 	# piscar
 	var malhas = modelo.find_children("", "MeshInstance3D", true, false)
 	for m in malhas:
 		m.material_override = mat_vermelho
+
+	if vida <= 0:
+		$CollisionShape3D.disabled = true
+		morreu.emit()
+		await get_tree().create_timer(0.08).timeout
+		queue_free()
+		return
+
 	await get_tree().create_timer(0.1).timeout
 	for m in malhas:
 		m.material_override = null
-
-	# morte
-	if vida <= 0:
-		morreu.emit()
-		queue_free()

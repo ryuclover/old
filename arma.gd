@@ -3,6 +3,9 @@ extends MeshInstance3D
 @onready var raycast = $"../RayCast3D"
 @onready var tiro = $"../RayCast3D/tiro"
 
+func _ready():
+	raycast.add_exception($"../../..")
+
 func _process(_delta):
 	if Input.is_action_just_pressed("atirar") and Input.get_mouse_mode() == Input.MOUSE_MODE_CAPTURED:
 		atirar()
