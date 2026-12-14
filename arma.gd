@@ -8,6 +8,9 @@ func _process(_delta):
 		atirar()
 
 func atirar():
+	# som
+	$AudioStreamPlayer.play()
+
 	# tiro
 	if raycast.is_colliding():
 		var alvo = raycast.get_collider()
